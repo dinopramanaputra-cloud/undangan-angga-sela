@@ -4,7 +4,7 @@ const apiBaseUrl = apiBaseUrlMeta
   : "";
 const apiUrl = (path) => `${apiBaseUrl}${path}`;
 
-const countdownDate = new Date("2027-05-28T07:30:00+07:00").getTime();
+const countdownDate = new Date("2027-05-29T07:30:00+07:00").getTime();
 
 function updateCountdown() {
   const now = Date.now();
